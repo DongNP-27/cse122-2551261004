@@ -1,3 +1,8 @@
+body {
+  max-width: 800px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
 h1 {
   color: #C2185B;
   font-size: 26px;
@@ -9,17 +14,12 @@ h1 {
   display: grid;
   grid-template-columns: 220px 1fr;
   gap: 24px;
-  width: 550px;
-  max-width: 100%;
-  margin: 0 auto;
 }
 
 .cot-trai img {
   display: block;
-  width: 160px;
-  max-width: 100%;
   height: auto;
-  margin: 0 auto;
+  max-width: 100%;
 }
 
 .nhan-muc {
@@ -28,15 +28,17 @@ h1 {
   font-weight: bold;
   display: inline-block;
   padding: 4px 10px;
+  font: bold;
 }
 
 .ds-vuong,
 .ds-tron {
   line-height: 1.9;
+  margin: 8px 0 16px;
 }
 
-.ds-vuong { list-style-type: square; }
-.ds-tron  { list-style-type: circle; }
+.ds-vuong {list-style-type: square; }
+.ds-tron  {list-style-type: circle; }
 
 .ban-quyen {
   text-align: center;
