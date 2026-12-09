@@ -1,0 +1,23 @@
+# Bài tập HTML và CSS - Bài 02: Hành trình Trung Hoa
+
+## Mô tả
+
+Trang giới thiệu hành trình du lịch Trung Hoa, có hình ảnh Vạn Lý Trường Thành.
+
+## Cài đặt
+
+Không cần cài đặt thêm thư viện hay công cụ build.
+
+## Cách sử dụng
+
+Mở file `index.html` bằng trình duyệt để xem trang. CSS nằm trong `css/style.css`, hình ảnh nằm trong `images/`.
+
+## Tệp chính
+
+- `index.html`: nội dung giới thiệu hành trình Trung Hoa.
+- `css/style.css`: kiểu trình bày nội dung và hình ảnh.
+- `images/greatwall.jpg`: ảnh Vạn Lý Trường Thành.
+
+## Tác giả và liên hệ
+
+Repository: [DongNP-27/cse122-2551261004](https://github.com/DongNP-27/cse122-2551261004)
