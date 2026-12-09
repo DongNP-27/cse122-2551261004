@@ -25,6 +25,7 @@ body {
 .bai-viet img {
     float: right;
     width: 300px;
+    height: auto;
     margin: 0 0 10px 20px;
     border-radius: 6px;
 }
