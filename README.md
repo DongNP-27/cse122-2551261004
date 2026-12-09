@@ -2,7 +2,7 @@
 
 ## Mô tả
 
-Kho mã nguồn gồm các bài thực hành HTML và CSS, được tổ chức theo thư mục `ex01` đến `ex08`. Bài `ex01` trình bày bài thơ **Bốn Mùa** với bố cục thích ứng trên màn hình nhỏ.
+Kho mã nguồn gồm các bài thực hành HTML và CSS, được tổ chức theo các thư mục `ex`.
 
 ## Cài đặt
 
@@ -10,7 +10,7 @@ Không cần cài đặt thêm thư viện hay công cụ build. Tải hoặc cl
 
 ## Cách sử dụng
 
-Mở file `ex01/index.html` bằng trình duyệt để xem bài thơ. Các file CSS và tài nguyên của từng bài nằm trong thư mục tương ứng.
+Mở file `/index.html` bằng trình duyệt để xem bài thơ. Các file CSS và tài nguyên của từng bài nằm trong thư mục tương ứng.
 
 ## Nội dung các bài
 
@@ -21,7 +21,6 @@ Mở file `ex01/index.html` bằng trình duyệt để xem bài thơ. Các file
 - `ex05`: Trang giới thiệu Công ty Hoa tươi Nhân Ái.
 - `ex06`: Danh sách các món ngon Hà Nội.
 - `ex07`: Trang thông tin khuyến mãi dầu gội Double Rich.
-- `ex08`: Bài thực hành HTML và CSS.
 
 ## Tác giả và liên hệ
 
