@@ -49,3 +49,19 @@ h1 {
   color: #0000EE;
   text-decoration: underline;
 }
+
+@media (max-width: 600px) {
+  body {
+    margin: 16px auto;
+  }
+
+  .bo-cuc-2-cot {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .cot-trai {
+    display: flex;
+    justify-content: center;
+  }
+}
