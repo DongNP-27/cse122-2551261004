@@ -1,8 +1,10 @@
-# Bài tập HTML và CSS - Bài 08
+# Bài tập HTML và CSS - Bài 08: Ai? Cái gì? Ở đâu?
 
 ## Mô tả
 
-Thư mục dành cho bài thực hành HTML và CSS số 08.
+Trang tin tổng hợp gồm tiêu đề chính, thanh chuyên mục ở bên trái và các bài viết được nhóm theo chủ đề: tình yêu và gia đình, sức khỏe, ẩm thực và âm nhạc.
+
+Giao diện sử dụng CSS Grid cho bố cục hai cột, có hiệu ứng cuộn mượt và chuyển sang bố cục một cột trên thiết bị màn hình nhỏ.
 
 ## Cài đặt
 
@@ -18,8 +20,9 @@ Không cần cài đặt thêm thư viện hay công cụ build. Để chạy HT
 
 ## Tệp chính
 
-- `index.html`: cấu trúc nội dung bài tập.
+- `index.html`: cấu trúc trang và nội dung các chuyên mục.
 - `css/style.css`: kiểu trình bày trang.
+- `images/`: hình ảnh minh họa cho các bài viết.
 
 ## Tác giả và liên hệ
 
