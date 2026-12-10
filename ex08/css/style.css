@@ -1,0 +1,33 @@
+:root {
+    --blue: #1668C1;
+    --text: #222;
+    --muted: #666;
+    --border: #e3e8ef;
+    --sidebar-bg:: #f4f7fb;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: var(--text);
+    background: #eef1f5;
+    line-height: 1.5;
+}
+
+a {
+    color: var(--blue);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
