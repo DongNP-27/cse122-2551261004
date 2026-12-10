@@ -12,7 +12,7 @@ Không cần cài đặt thêm thư viện hay công cụ build. Tải hoặc cl
 
 Mở file `/index.html` bằng trình duyệt để xem bài thơ. Các file CSS và tài nguyên của từng bài nằm trong thư mục tương ứng.
 
-## Nội dung các bài
+## Nội dung các bài hiện có
 
 - `ex01`: Bài thơ Bốn Mùa.
 - `ex02`: Hành trình du lịch Trung Hoa.
