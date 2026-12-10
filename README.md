@@ -27,6 +27,7 @@ Kho mã nguồn gồm các bài thực hành HTML và CSS, được tổ chức 
 - `ex05`: Trang giới thiệu Công ty Hoa tươi Nhân Ái.
 - `ex06`: Danh sách các món ngon Hà Nội.
 - `ex07`: Trang thông tin khuyến mãi dầu gội Double Rich.
+- `ex08`: Trang tin tổng hợp "Ai? Cái gì? Ở đâu?"
 
 ## Cấu trúc thư mục hiện có
 
@@ -83,6 +84,20 @@ cse122-2551261004/
 │   │   └── style.css
 │   ├── images/
 │   │   └── DoubleRich.jpg
+│   ├── .gitignore
+│   ├── index.html
+│   └── README.md
+├── ex08/
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   │   ├── Am_thuc.jpg
+│   │   ├── Nhac_dan_ca.jpg
+│   │   ├── Suc_khoe_03.jpg
+│   │   ├── comtrua.jpg
+│   │   ├── nhac_thieu_nhi.jpg
+│   │   ├── nosmoke.jpg
+│   │   └── traucau.jpg
 │   ├── .gitignore
 │   ├── index.html
 │   └── README.md
