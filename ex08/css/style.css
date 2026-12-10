@@ -31,3 +31,20 @@ a {
 a:hover {
     text-decoration: underline;
 }
+
+.page {
+    min-width: 960px;
+    margin: 0 auto;
+    background: #fff;
+    min-height: 100vh;
+}
+
+.site-header {
+    padding: 16px 20px 10px;
+    border-bottom: 3px solid var(--blue);
+}
+
+.site-header h1 {
+    color: var(--blue);
+    font-size: 28px;
+}
