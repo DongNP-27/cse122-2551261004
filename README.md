@@ -28,6 +28,68 @@ Kho mã nguồn gồm các bài thực hành HTML và CSS, được tổ chức 
 - `ex06`: Danh sách các món ngon Hà Nội.
 - `ex07`: Trang thông tin khuyến mãi dầu gội Double Rich.
 
+## Cấu trúc thư mục hiện có
+
+```
+cse122-2551261004/
+├── ex01/
+│   ├── css/
+│   │   └── style.css
+│   ├── .gitignore
+│   ├── index.html
+│   └── README.md
+├── ex02/
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   │   └── greatwall.jpg
+│   ├── .gitignore
+│   ├── index.html
+│   └── README.md
+├── ex03/
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   │   └── vinh-ha-long.jpg
+│   ├── .gitignore
+│   ├── index.html
+│   └── README.md
+├── ex04/
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   │   └── da-nang.jpg
+│   ├── .gitignore
+│   ├── index.html
+│   └── README.md
+├── ex05/
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   │   └── Rose.gif
+│   ├── .gitignore
+│   ├── index.html
+│   └── README.md
+├── ex06/
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   │   └── Bat.gif
+│   ├── .gitignore
+│   ├── index.html
+│   └── README.md
+├── ex07/
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   │   └── DoubleRich.jpg
+│   ├── .gitignore
+│   ├── index.html
+│   └── README.md
+├── .gitignore
+└── README.md
+```
+
 ## Tác giả và liên hệ
 
 Repository: [DongNP-27/cse122-2551261004](https://github.com/DongNP-27/cse122-2551261004)
