@@ -48,32 +48,51 @@ a:hover {
 }
 
 .layout {
-  display: grid;
-  grid-template-columns: 210px 1fr;
+    display: grid;
+    grid-template-columns: 210px 1fr;
 }
 
 .sidebar {
-  background: var(--sidebar-bg);
-  border-right: 1px solid var(--border);
-  padding: 16px;
-  position: sticky;
-  top: 0;
-  align-self: start;
+    background: var(--sidebar-bg);
+    border-right: 1px solid var(--border);
+    padding: 16px;
+    position: sticky;
+    top: 0;
+    align-self: start;
 }
 .sidebar-title {
-  font-size: 11px;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-  color: var(--muted);
-  margin-bottom: 8px;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 8px;
 }
 .sidebar ul {
-  list-style: none;
+    list-style: none;
 }
 .sidebar li {
-  margin-bottom: 6px;
+    margin-bottom: 6px;
 }
 .sidebar a {
-  font-size: 14px;
-  font-weight: 600;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.content {
+    padding: 16px 20px;
+}
+
+section {
+    margin-bottom: 28px;
+    scroll-margin-top: 12px;   /* chừa khoảng trống phía trên khi nhảy tới neo */
+}
+
+section h2 {
+    background: var(--blue);
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 3px;
+    margin-bottom: 10px;
 }
