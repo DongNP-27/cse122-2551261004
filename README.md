@@ -6,11 +6,17 @@ Kho mã nguồn gồm các bài thực hành HTML và CSS, được tổ chức 
 
 ## Cài đặt
 
-Không cần cài đặt thêm thư viện hay công cụ build. Tải hoặc clone repository về máy để xem mã nguồn.
+1. Tải hoặc clone repository về máy:
+   ```bash
+   git clone https://github.com/DongNP-27/cse122-2551261004.git
+   ```
+2. Mở thư mục dự án bằng Visual Studio Code.
+3. Cài đặt extension **Live Server** (tác giả: *Ritwick Dey*) từ mục Extensions (`Ctrl + Shift + X`) để chạy file HTML với tính năng tự động tải lại trang.
 
 ## Cách sử dụng
 
-Mở file `/index.html` bằng trình duyệt để xem bài thơ. Các file CSS và tài nguyên của từng bài nằm trong thư mục tương ứng.
+- **Chạy bằng Live Server (khuyên dùng):** Mở file `index.html` ở thư mục gốc hoặc trong từng thư mục bài tập (ví dụ `ex01/index.html`), sau đó nhấn **Go Live** ở thanh trạng thái góc dưới bên phải VS Code (hoặc chuột phải vào file `index.html` chọn **Open with Live Server**).
+- **Mở trực tiếp:** Mở file `/index.html` bằng trình duyệt để xem trang. Các file CSS và tài nguyên của từng bài nằm trong thư mục tương ứng.
 
 ## Nội dung các bài hiện có
 
