@@ -112,3 +112,26 @@ body {
     color: #1565C0;
     font-size: 14px;
 }
+
+@media (max-width: 900px) {
+    .the-cv {
+        grid-template-columns: 240px 1fr;
+    }
+    .cot-phai {
+        padding: 24px;
+    }
+}
+
+
+@media (max-width: 640px) {
+    .the-cv {
+        grid-template-columns: 1fr;
+    }
+    .cot-trai {
+        padding: 24px 20px;
+    }
+    .lien-he {
+        max-width: 260px;
+        margin: 0 auto;
+    }
+}
