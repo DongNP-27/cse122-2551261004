@@ -28,6 +28,7 @@ Kho mã nguồn gồm các bài thực hành HTML và CSS, được tổ chức 
 - `ex06`: Danh sách các món ngon Hà Nội.
 - `ex07`: Trang thông tin khuyến mãi dầu gội Double Rich.
 - `ex08`: Trang tin tổng hợp "Ai? Cái gì? Ở đâu?"
+- `ex09`: Hồ sơ cá nhân dạng CV với bố cục hai cột.
 
 ## Cấu trúc thư mục hiện có
 
@@ -99,6 +100,11 @@ cse122-2551261004/
 │   │   ├── nosmoke.jpg
 │   │   └── traucau.jpg
 │   ├── .gitignore
+│   ├── index.html
+│   └── README.md
+├── ex09/
+│   ├── css/
+│   │   └── style.css
 │   ├── index.html
 │   └── README.md
 ├── .gitignore
