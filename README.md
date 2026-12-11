@@ -105,6 +105,7 @@ cse122-2551261004/
 ├── ex09/
 │   ├── css/
 │   │   └── style.css
+│   ├── .gitignore
 │   ├── index.html
 │   └── README.md
 ├── .gitignore
