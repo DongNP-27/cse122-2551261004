@@ -6,6 +6,10 @@ Trang tin tổng hợp gồm tiêu đề chính, thanh chuyên mục ở bên tr
 
 Giao diện sử dụng CSS Grid cho bố cục hai cột, có hiệu ứng cuộn mượt và chuyển sang bố cục một cột trên thiết bị màn hình nhỏ.
 
+## Minh họa
+
+![ảnh minh họa](page_illustration.jpg)
+
 ## Cài đặt
 
 Không cần cài đặt thêm thư viện hay công cụ build. Để chạy HTML thuận tiện và tự động tải lại khi chỉnh sửa:
