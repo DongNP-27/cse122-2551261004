@@ -29,6 +29,7 @@ Kho mã nguồn gồm các bài thực hành HTML và CSS, được tổ chức 
 - `ex07`: Trang thông tin khuyến mãi dầu gội Double Rich.
 - `ex08`: Trang tin tổng hợp "Ai? Cái gì? Ở đâu?"
 - `ex09`: Hồ sơ cá nhân dạng CV với bố cục hai cột.
+- `ex10`: Biểu mẫu liên hệ khách hàng.
 
 ## Cấu trúc thư mục hiện có
 
@@ -103,6 +104,12 @@ cse122-2551261004/
 │   ├── index.html
 │   └── README.md
 ├── ex09/
+│   ├── css/
+│   │   └── style.css
+│   ├── .gitignore
+│   ├── index.html
+│   └── README.md
+├── ex10/
 │   ├── css/
 │   │   └── style.css
 │   ├── .gitignore
