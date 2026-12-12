@@ -56,6 +56,9 @@ a:hover {
     background: var(--sidebar-bg);
     border-right: 1px solid var(--border);
     padding: 16px;
+    position: sticky;
+    top: 0;
+    align-self: start;
 }
 .sidebar-title {
     font-size: 11px;
