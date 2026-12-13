@@ -30,6 +30,8 @@ Kho mã nguồn gồm các bài thực hành HTML và CSS, được tổ chức 
 - `ex08`: Trang tin tổng hợp "Ai? Cái gì? Ở đâu?"
 - `ex09`: Hồ sơ cá nhân dạng CV với bố cục hai cột.
 - `ex10`: Biểu mẫu liên hệ khách hàng.
+- `ex11`: Thư viện ảnh Việt Nam với lưới `figure` / `figcaption` responsive.
+- `ex13`: Album ảnh (đang thực hiện — mới có tài nguyên trong `images/`).
 
 ## Cấu trúc thư mục hiện có
 
@@ -112,6 +114,19 @@ cse122-2551261004/
 ├── ex10/
 │   ├── css/
 │   │   └── style.css
+│   ├── .gitignore
+│   ├── index.html
+│   └── README.md
+├── ex11/
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   │   ├── 1-vinh-ha-long.jpg
+│   │   ├── 2-son-doong.jpg
+│   │   ├── 3-thac-ban-gioc.jpg
+│   │   ├── 4-fansipan.jpg
+│   │   ├── 5-mekong.jpg
+│   │   └── 6-phong-nha.jpg
 │   ├── .gitignore
 │   ├── index.html
 │   └── README.md
