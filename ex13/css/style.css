@@ -56,3 +56,26 @@ body {
 .hai-cham.an {
     opacity: 0;
 }
+
+.loi-chao {
+  margin: 40px auto 16px;
+  padding: 24px;
+  max-width: 85%;
+  text-align: center;
+  background: var(--nen-the);
+  border-radius: var(--bo-goc);
+}
+
+.loi-chao p {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: var(--co-chao);
+    color: var(--mau-chao);
+}
+
+.chi-doc-man-hinh {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+}
