@@ -79,3 +79,24 @@ body {
     overflow: hidden;
     clip: rect(0 0 0 0);
 }
+
+@media (max-width: 600px) {
+    :root {
+        --kich-so: 28px;
+        --kich-hai-cham: 14px;
+        --co-chao: 2.2rem;
+    }
+  .dong-ho {
+        gap: 6px;
+        padding: 24px 8px;
+    }
+}
+
+@media (max-width: 380px) {
+    :root {
+        --kich-so: 22px;
+        --kich-hai-cham: 10px;
+        --co-chao: 1.7rem;
+    }
+}
+
