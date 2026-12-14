@@ -11,3 +11,24 @@
     --bo-goc: 20px;
     --khoang-cach: 16px;
 }
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--nen-trang);
+    color: var(--mau-chu);
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.trang {
+    width: min(100%, 760px);
+    padding: var(--khoang-cach);
+}
