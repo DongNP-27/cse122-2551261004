@@ -32,3 +32,22 @@ body {
     border-radius: 10px;
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
 }
+
+.an-tieu-de {
+    position: absolute;
+    width: 1px; height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+}
+
+.to-lich {
+    border: 1px solid var(--vien-to-lich);
+    background: var(--nen-to-lich);
+    text-align: center;
+    padding: 16px;
+    border-radius: 8px;
+}
+.nam   { color: var(--do);   font-size: 14px; }
+.thang { color: var(--xanh); font-size: 18px; }
+.ngay  { color: var(--do);   font-size: 52px; font-weight: bold; }
+.thu   { color: var(--xanh); font-size: 18px; }
