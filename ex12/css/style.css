@@ -51,3 +51,45 @@ body {
 .thang { color: var(--xanh); font-size: 18px; }
 .ngay  { color: var(--do);   font-size: 52px; font-weight: bold; }
 .thu   { color: var(--xanh); font-size: 18px; }
+
+#form-lich {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid var(--xanh);
+    border-radius: 8px;
+    padding: 16px;
+}
+#form-lich label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 15px;
+}
+#form-lich input {
+    width: 64px;
+    margin-top: 4px;
+    padding: 6px;
+    text-align: center;
+    border: 1px solid var(--vien-to-lich);
+    border-radius: 6px;
+    background: var(--nen-input);
+    color: var(--chu-thuong);
+}
+#form-lich button {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 6px;
+    background: #546E7A;
+    color: #fff;
+    cursor: pointer;
+}
+#form-lich button:hover { background: #37474F; }
+
+.loi {
+    color: var(--do);
+    text-align: center;
+    margin: 8px 0 0;
+    min-height: 1em;
+}
