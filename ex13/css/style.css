@@ -32,3 +32,27 @@ body {
     width: min(100%, 760px);
     padding: var(--khoang-cach);
 }
+
+.dong-ho {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 40px var(--khoang-cach);
+    background: var(--nen-dong-ho);
+    border-radius: var(--bo-goc);
+}
+
+.dong-ho img {
+    width: var(--kich-so);
+    height: auto;
+}
+
+.dong-ho .hai-cham {
+    width: var(--kich-hai-cham);
+    transition: opacity 0.1s;
+}
+
+.hai-cham.an {
+    opacity: 0;
+}
