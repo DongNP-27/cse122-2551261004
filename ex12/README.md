@@ -26,7 +26,6 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 - `css/style.css`: giao diện, nền và bố cục responsive.
 - `js/script.js`: hiển thị lịch, kiểm tra ngày hợp lệ và lời chào.
 - `images/Nen.gif`: ảnh nền.
-- `images/page_illustration.jpg`: ảnh minh họa trang.
 
 ## Tác giả và liên hệ
 
