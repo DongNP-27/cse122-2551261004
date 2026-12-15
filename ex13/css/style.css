@@ -1,15 +1,15 @@
 :root {
-    --nen-trang: #f0f1f5;
-    --nen-the: #ffffff;
-    --nen-dong-ho: #000000;
-    --mau-chao: #c8262f;
-    --mau-chu: #1a1a1a;
+    --bg-page: #f0f1f5;
+    --bg-card: #ffffff;
+    --bg-clock: #000000;
+    --color-greeting: #c8262f;
+    --color-text: #1a1a1a;
 
-    --kich-so: 40px;
-    --kich-hai-cham: 20px;
-    --co-chao: 3.5rem;
-    --bo-goc: 20px;
-    --khoang-cach: 16px;
+    --digit-size: 40px;
+    --colon-size: 20px;
+    --greeting-size: 3.5rem;
+    --border-radius: 20px;
+    --spacing: 16px;
 }
 
 * {
@@ -23,14 +23,14 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    background: var(--nen-trang);
-    color: var(--mau-chu);
+    background: var(--bg-page);
+    color: var(--color-text);
     font-family: "Segoe UI", Arial, sans-serif;
 }
 
 .trang {
     width: min(100%, 760px);
-    padding: var(--khoang-cach);
+    padding: var(--spacing);
 }
 
 .dong-ho {
@@ -38,18 +38,18 @@ body {
     justify-content: center;
     align-items: center;
     gap: 10px;
-    padding: 40px var(--khoang-cach);
-    background: var(--nen-dong-ho);
-    border-radius: var(--bo-goc);
+    padding: 40px var(--spacing);
+    background: var(--bg-clock);
+    border-radius: var(--border-radius);
 }
 
 .dong-ho img {
-    width: var(--kich-so);
+    width: var(--digit-size);
     height: auto;
 }
 
 .dong-ho .hai-cham {
-    width: var(--kich-hai-cham);
+    width: var(--colon-size);
     transition: opacity 0.1s;
 }
 
@@ -62,14 +62,14 @@ body {
   padding: 24px;
   max-width: 85%;
   text-align: center;
-  background: var(--nen-the);
-  border-radius: var(--bo-goc);
+  background: var(--bg-card);
+  border-radius: var(--border-radius);
 }
 
 .loi-chao p {
     font-family: Georgia, "Times New Roman", serif;
-    font-size: var(--co-chao);
-    color: var(--mau-chao);
+    font-size: var(--greeting-size);
+    color: var(--color-greeting);
 }
 
 .chi-doc-man-hinh {
@@ -82,9 +82,9 @@ body {
 
 @media (max-width: 600px) {
     :root {
-        --kich-so: 28px;
-        --kich-hai-cham: 14px;
-        --co-chao: 2.2rem;
+        --digit-size: 28px;
+        --colon-size: 14px;
+        --greeting-size: 2.2rem;
     }
   .dong-ho {
         gap: 6px;
@@ -94,17 +94,17 @@ body {
 
 @media (max-width: 380px) {
     :root {
-        --kich-so: 22px;
-        --kich-hai-cham: 10px;
-        --co-chao: 1.7rem;
+        --digit-size: 22px;
+        --colon-size: 10px;
+        --greeting-size: 1.7rem;
     }
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-        --nen-trang: #14151a;
-        --nen-the: #23252d;
-        --mau-chao: #ff6b73;
-        --mau-chu: #e6e6e6;
+        --bg-page: #14151a;
+        --bg-card: #23252d;
+        --color-greeting: #ff6b73;
+        --color-text: #e6e6e6;
   }
 }
