@@ -1,11 +1,11 @@
 :root {
-    --do: #C62828;
-    --xanh: #1565C0;
-    --nen-khung: rgba(255, 255, 255, 0.94);
-    --nen-to-lich: #FFFFFF;
-    --vien-to-lich: #ccc;
-    --chu-thuong: #222;
-    --nen-input: #fff;
+    --red: #C62828;
+    --blue: #1565C0;
+    --card-background: rgba(255, 255, 255, 0.94);
+    --calendar-background: #FFFFFF;
+    --border-color: #ccc;
+    --text-color: #222;
+    --input-background: #fff;
 }
 
 * { box-sizing: border-box; }
@@ -20,7 +20,7 @@ body {
     gap: 16px;
     padding: 16px;
     font-family: Arial, Helvetica, sans-serif;
-    color: var(--chu-thuong);
+    color: var(--text-color);
     background: url("images/Nen.gif") repeat;
 }
 
@@ -28,7 +28,7 @@ body {
     width: 420px;
     max-width: 100%;
     padding: 24px;
-    background: var(--nen-khung);
+    background: var(--card-background);
     border-radius: 10px;
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
 }
@@ -41,19 +41,19 @@ body {
 }
 
 .to-lich {
-    border: 1px solid var(--vien-to-lich);
-    background: var(--nen-to-lich);
+    border: 1px solid var(--border-color);
+    background: var(--calendar-background);
     text-align: center;
     padding: 16px;
     border-radius: 8px;
 }
-.nam   { color: var(--do);   font-size: 14px; }
-.thang { color: var(--xanh); font-size: 18px; }
-.ngay  { color: var(--do);   font-size: 52px; font-weight: bold; }
-.thu   { color: var(--xanh); font-size: 18px; }
+.nam   { color: var(--red);  font-size: 14px; }
+.thang { color: var(--blue); font-size: 18px; }
+.ngay  { color: var(--red);  font-size: 52px; font-weight: bold; }
+.thu   { color: var(--blue); font-size: 18px; }
 
 .chao {
-  color: var(--do);
+  color: var(--red);
   font-size: 17px;
   font-style: italic;
   text-align: center;
@@ -65,7 +65,7 @@ body {
     gap: 10px;
     align-items: center;
     justify-content: center;
-    border: 2px solid var(--xanh);
+    border: 2px solid var(--blue);
     border-radius: 8px;
     padding: 16px;
 }
@@ -80,10 +80,10 @@ body {
     margin-top: 4px;
     padding: 6px;
     text-align: center;
-    border: 1px solid var(--vien-to-lich);
+    border: 1px solid var(--border-color);
     border-radius: 6px;
-    background: var(--nen-input);
-    color: var(--chu-thuong);
+    background: var(--input-background);
+    color: var(--text-color);
 }
 #form-lich button {
     padding: 10px 14px;
@@ -96,7 +96,7 @@ body {
 #form-lich button:hover { background: #37474F; }
 
 .loi {
-    color: var(--do);
+    color: var(--red);
     text-align: center;
     margin: 8px 0 0;
     min-height: 1em;
@@ -112,12 +112,12 @@ body {
 
 @media (prefers-color-scheme: dark) {
     :root {
-        --do: #EF9A9A;
-        --xanh: #64B5F6;
-        --nen-khung: rgba(30, 30, 30, 0.94);
-        --nen-to-lich: #2a2a2a;
-        --vien-to-lich: #555;
-        --chu-thuong: #eee;
-        --nen-input: #333;
+        --red: #EF9A9A;
+        --blue: #64B5F6;
+        --card-background: rgba(30, 30, 30, 0.94);
+        --calendar-background: #2a2a2a;
+        --border-color: #555;
+        --text-color: #eee;
+        --input-background: #333;
     }
 }
