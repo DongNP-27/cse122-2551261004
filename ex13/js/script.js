@@ -7,3 +7,13 @@ const giayDonVi = document.getElementById("giay-donvi");
 
 const dsHaiCham = document.querySelectorAll(".hai-cham");
 const loiChao   = document.getElementById("loi-chao");
+
+function hienSo(the, so) {
+    the.src = "Anh/Bai13/0" + so + ".gif";
+    the.alt = "Số " + so;
+}
+
+function hienCapSo(theChuc, theDonVi, n) {
+    hienSo(theChuc, Math.floor(n / 10));
+    hienSo(theDonVi, n % 10);
+}
