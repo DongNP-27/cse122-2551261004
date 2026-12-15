@@ -32,7 +32,7 @@ Kho mã nguồn gồm các bài thực hành HTML và CSS, được tổ chức 
 - `ex10`: Biểu mẫu liên hệ khách hàng.
 - `ex11`: Thư viện ảnh Việt Nam với lưới `figure` / `figcaption` responsive.
 - `ex12`: Trang lịch Vạn Niên, hiển thị thứ trong tuần và kiểm tra ngày hợp lệ.
-- `ex13`: Album ảnh (đang thực hiện — mới có tài nguyên trong `images/`).
+- `ex13`: Đồng hồ điện tử hiển thị thời gian thực bằng chữ số GIF và lời chào theo buổi.
 
 ## Cấu trúc thư mục hiện có
 
@@ -136,6 +136,17 @@ cse122-2551261004/
 │   │   └── style.css
 │   ├── images/
 │   │   ├── Nen.gif
+│   ├── js/
+│   │   └── script.js
+│   ├── .gitignore
+│   ├── index.html
+│   └── README.md
+├── ex13/
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   │   ├── 00.gif - 09.gif
+│   │   └── haicham.gif
 │   ├── js/
 │   │   └── script.js
 │   ├── .gitignore
