@@ -24,7 +24,7 @@ function inLich(ngay, thang, nam) {
         date.getDate() === ngay;
 
     if (!hopLe) {
-        thongBaoLoi.textContent = "Ngày không tồn tại, nhập lại nha!";
+        thongBaoLoi.textContent = "Ngày không tồn tại, nhập lại!";
         return;
     }
     thongBaoLoi.textContent = "";
@@ -34,3 +34,19 @@ function inLich(ngay, thang, nam) {
     document.querySelector(".ngay").textContent = ngay;
     document.querySelector(".thu").textContent = dinhDangThu.format(date);
 }
+
+formLich.addEventListener("submit", function (event) {
+    event.preventDefault(); // chặn trang tải lại
+    inLich(
+        Number(nhapNgay.value),
+        Number(nhapThang.value),
+        Number(nhapNam.value)
+    );
+});
+
+const homNay = new Date();
+nhapNgay.value = homNay.getDate();
+nhapThang.value = homNay.getMonth() + 1;
+nhapNam.value = homNay.getFullYear();
+inLich(homNay.getDate(), homNay.getMonth() + 1, homNay.getFullYear());
+hienLoiChao();
