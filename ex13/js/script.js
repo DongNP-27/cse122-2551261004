@@ -9,7 +9,7 @@ const dsHaiCham = document.querySelectorAll(".hai-cham");
 const loiChao   = document.getElementById("loi-chao");
 
 function hienSo(the, so) {
-    the.src = "Anh/Bai13/0" + so + ".gif";
+    the.src = "images/0" + so + ".gif";
     the.alt = "Số " + so;
 }
 
