@@ -1,19 +1,5 @@
-const gioChuc   = document.getElementById("gio-chuc");
-const gioDonVi  = document.getElementById("gio-donvi");
-const phutChuc  = document.getElementById("phut-chuc");
-const phutDonVi = document.getElementById("phut-donvi");
-const giayChuc  = document.getElementById("giay-chuc");
-const giayDonVi = document.getElementById("giay-donvi");
-
-const dsHaiCham = document.querySelectorAll(".hai-cham");
-const loiChao   = document.getElementById("loi-chao");
-
-function hienSo(the, so) {
-    the.src = "images/0" + so + ".gif";
-    the.alt = "Số " + so;
-}
-
-function hienCapSo(theChuc, theDonVi, n) {
-    hienSo(theChuc, Math.floor(n / 10));
-    hienSo(theDonVi, n % 10);
-}
+const formLich = document.getElementById("form-lich");
+const nhapNgay = document.getElementById("nhap-ngay");
+const nhapThang = document.getElementById("nhap-thang");
+const nhapNam = document.getElementById("nhap-nam");
+const thongBaoLoi = document.getElementById("thong-bao-loi");
