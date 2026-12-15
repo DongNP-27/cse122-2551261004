@@ -31,6 +31,7 @@ Kho mã nguồn gồm các bài thực hành HTML và CSS, được tổ chức 
 - `ex09`: Hồ sơ cá nhân dạng CV với bố cục hai cột.
 - `ex10`: Biểu mẫu liên hệ khách hàng.
 - `ex11`: Thư viện ảnh Việt Nam với lưới `figure` / `figcaption` responsive.
+- `ex12`: Trang lịch Vạn Niên, hiển thị thứ trong tuần và kiểm tra ngày hợp lệ.
 - `ex13`: Album ảnh (đang thực hiện — mới có tài nguyên trong `images/`).
 
 ## Cấu trúc thư mục hiện có
@@ -127,6 +128,16 @@ cse122-2551261004/
 │   │   ├── 4-fansipan.jpg
 │   │   ├── 5-mekong.jpg
 │   │   └── 6-phong-nha.jpg
+│   ├── .gitignore
+│   ├── index.html
+│   └── README.md
+├── ex12/
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   │   ├── Nen.gif
+│   ├── js/
+│   │   └── script.js
 │   ├── .gitignore
 │   ├── index.html
 │   └── README.md
