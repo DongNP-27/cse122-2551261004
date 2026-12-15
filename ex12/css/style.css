@@ -52,6 +52,14 @@ body {
 .ngay  { color: var(--do);   font-size: 52px; font-weight: bold; }
 .thu   { color: var(--xanh); font-size: 18px; }
 
+.chao {
+  color: var(--do);
+  font-size: 17px;
+  font-style: italic;
+  text-align: center;
+  margin: 16px 0;
+}
+
 #form-lich {
     display: flex;
     gap: 10px;
