@@ -15,19 +15,20 @@
                 <p>Thêm việc mới, đánh dấu hoàn thành hoặc xoá — tất cả bằng JavaScript.</p>
             </header>
 
-            <section aria-label="Thêm công việc">
+            <section class="khu-nhap">
                 <form class="thanh-nhap" id="form-them">
-                    <input type="text" id="o-nhap" placeholder="Nhập việc cần làm..." aria-label="Tên công việc" autocomplete="off">
+                    <label for="o-nhap" class="an-nhan">Tên công việc mới</label>
+                    <input type="text" id="o-nhap" placeholder="Nhập việc cần làm..." autocomplete="off">
                     <button type="submit">Thêm</button>
                 </form>
             </section>
 
-            <section aria-label="Danh sách công việc">
-                <ul id="ds-viec"></ul>
+            <section class="khu-danh-sach">
+                <ul id="danh-sach"></ul>
             </section>
 
-            <footer class="chan-trang">
-                <p id="thong-ke">Còn 0 việc chưa hoàn thành</p>
+            <footer class="chan-trang" id="chan-trang">
+                Còn 0 việc chưa hoàn thành
             </footer>
         </article>
   </main>
