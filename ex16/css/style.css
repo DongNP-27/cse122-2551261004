@@ -1,0 +1,19 @@
+:root {
+  --tim: #6d28d9;
+  --tim-vien: #a78bfa;
+  --chu-tren-tim: #ffffff;
+
+  --nen-trang: #f5f3ff;
+  --nen-the: #ffffff;
+  --chu: #1f2937;
+  --chu-phu: #6b7280;
+  --chu-xong: #9ca3af;
+
+  --vien-input: #ddd6fe;
+  --vien-dong: #ede9fe;
+
+  --nen-xoa: #fde2e2;
+  --chu-xoa: #b91c1c;
+
+  --bong: rgba(0, 0, 0, 0.1);
+}
