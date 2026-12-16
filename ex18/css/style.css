@@ -1,0 +1,9 @@
+:root {
+  --color-bg: #fffaf3;
+  --color-text: #222222;
+  --color-primary: #E65100;      /* cam đậm */
+  --color-green: #2E7D32;        /* xanh lá */
+  --color-green-bg: #f4fbf4;     /* nền xanh nhạt */
+  --radius: 8px;
+  --gap: 24px;
+}
