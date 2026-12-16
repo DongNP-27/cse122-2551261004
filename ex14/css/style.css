@@ -1,9 +1,24 @@
 :root {
-  --xanh-dam: #2E7D32;
-  --vang: #FFEB3B;
-  --chu-dan-nhap: #1b5e20;
-  --vien: #e0e6df;
-  --nen-trang: #f1f3f1;
-  --nen-the: #ffffff;
-  --chu: #333333;
+    --xanh-dam: #2E7D32;
+    --vang: #FFEB3B;
+    --chu-dan-nhap: #1b5e20;
+    --vien: #e0e6df;
+    --nen-trang: #f1f3f1;
+    --nen-the: #ffffff;
+    --chu: #333333;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--nen-trang);
+    color: var(--chu);
+}
+
+.trang {
+    max-width: 900px;
+    margin: 0 auto;
+    background: var(--nen-trang);
 }
