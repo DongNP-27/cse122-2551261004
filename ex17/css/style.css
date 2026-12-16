@@ -1,13 +1,38 @@
 :root {
-  --nen-trang: #fff7ed;
-  --nen-the: #ffffff;
-  --vien-the: #fed7aa;
-  --mau-chinh: #c2410c;
-  --chu: #1e293b;
-  --chu-phu: #64748b;
-  --nen-input: #ffffff;
-  --vien-input: #cbd5e1;
-  --do: #dc2626;
-  --nen-do: #fef2f2;
-  --xanh: #16a34a;
+    --nen-trang: #fff7ed;
+    --nen-the: #ffffff;
+    --vien-the: #fed7aa;
+    --mau-chinh: #c2410c;
+    --chu: #1e293b;
+    --chu-phu: #64748b;
+    --nen-input: #ffffff;
+    --vien-input: #cbd5e1;
+    --do: #dc2626;
+    --nen-do: #fef2f2;
+    --xanh: #16a34a;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    background: var(--nen-trang);
+    color: var(--chu);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.the-dk {
+    width: 100%;
+    max-width: 560px;
+    padding: 28px;
+    background: var(--nen-the);
+    border: 1px solid var(--vien-the);
+    border-radius: 12px;
 }
