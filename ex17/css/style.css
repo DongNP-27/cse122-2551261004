@@ -79,3 +79,17 @@ input.ok {
     border: 2px solid var(--xanh);
     background: var(--nen-input);
 }
+
+.tb {
+  min-height: 20px;
+  margin-top: 4px;
+  font-size: 14px;
+}
+
+.tb.loi {
+  color: var(--do);
+}
+
+.tb.ok {
+  color: var(--xanh);
+}
