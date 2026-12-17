@@ -47,3 +47,12 @@ body {
     color: var(--chu-phu);
     font-size: 14px;
 }
+
+.may-tinh {
+    width: 320px;
+    max-width: 100%;
+    padding: 16px;
+    background: var(--vo-may);
+    border-radius: var(--bo-goc);
+    box-shadow: var(--bong);
+}
