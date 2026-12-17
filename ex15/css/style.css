@@ -56,3 +56,27 @@ body {
     border-radius: var(--bo-goc);
     box-shadow: var(--bong);
 }
+
+.man-hinh {
+    margin-bottom: 16px;
+    padding: 12px 16px;
+    background: var(--man-hinh-nen);
+    color: var(--man-hinh-chu);
+    font-family: monospace;
+    text-align: right;
+    border-radius: 10px;
+}
+
+.phep-tinh {
+    min-height: 22px;
+    font-size: 16px;
+    opacity: 0.75;
+    overflow-wrap: anywhere;
+}
+
+.ket-qua {
+    font-size: 34px;
+    font-weight: 700;
+    overflow-x: auto;
+    white-space: nowrap;
+}
