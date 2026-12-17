@@ -120,3 +120,35 @@ li {
 li:last-child {
     border-bottom: none;
 }
+
+.o-kiem {
+    flex-shrink: 0;
+    width: 24px;
+    height: 24px;
+    border: 2px solid var(--tim-vien);
+    border-radius: 6px;
+}
+
+.ten-viec {
+    flex: 1;
+}
+
+li.done .o-kiem {
+    background: var(--tim);
+    border-color: var(--tim);
+}
+
+li.done .ten-viec {
+    text-decoration: line-through;
+    color: var(--chu-xong);
+}
+
+.nut-xoa {
+    padding: 5px 12px;
+    font-size: 0.9rem;
+    color: var(--chu-xoa);
+    background: var(--nen-xoa);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
