@@ -60,3 +60,11 @@ header h1 { margin: 0; font-size: 1.4rem; }
     object-fit: cover;
     border-bottom: 3px solid var(--xanh-dam);
 }
+
+.noi-dung { padding: 10px 12px; }
+.noi-dung h2 {
+    margin: 0 0 6px;
+    font-size: 1rem;
+    color: var(--chu-dan-nhap);
+}
+.noi-dung p { margin: 0; font-size: 0.85rem; line-height: 1.4; }
