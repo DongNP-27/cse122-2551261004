@@ -36,3 +36,27 @@ main {
     justify-content: center;
     padding: 40px 16px;
 }
+
+.ung-dung {
+    width: 600px;
+    background: var(--nen-the);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 14px 34px var(--bong);
+}
+
+header {
+    background: var(--tim);
+    color: var(--chu-tren-tim);
+    padding: 18px 24px;
+}
+
+header h1 {
+    font-size: 1.5rem;
+}
+
+header p {
+    font-size: 0.9rem;
+    margin-top: 4px;
+    opacity: 0.9;
+}
