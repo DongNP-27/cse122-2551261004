@@ -18,7 +18,23 @@ body {
 }
 
 .trang {
-    max-width: 900px;
+    max-width: 1000px;
     margin: 0 auto;
     background: var(--nen-trang);
+}
+
+header {
+    background: var(--xanh-dam);
+    color: var(--vang);
+    text-align: center;
+    padding: 18px;
+}
+header h1 { margin: 0; font-size: 1.4rem; }
+
+.dan-nhap {
+    margin: 0;
+    padding: 14px 24px;
+    color: var(--chu-dan-nhap);
+    font-style: italic;
+    border-bottom: 1px solid var(--vien);
 }
