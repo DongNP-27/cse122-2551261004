@@ -36,3 +36,14 @@ body {
     border: 1px solid var(--vien-the);
     border-radius: 12px;
 }
+
+h1 {
+    margin: 0 0 4px;
+    color: var(--mau-chinh);
+}
+
+header p {
+    margin: 0 0 20px;
+    color: var(--chu-phu);
+    font-size: 14px;
+}
