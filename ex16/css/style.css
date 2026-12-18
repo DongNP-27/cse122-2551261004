@@ -1,21 +1,21 @@
 :root {
-    --tim: #6d28d9;
-    --tim-vien: #a78bfa;
-    --chu-tren-tim: #ffffff;
+    --purple: #6d28d9;
+    --purple-border: #a78bfa;
+    --text-on-purple: #ffffff;
 
-    --nen-trang: #f5f3ff;
-    --nen-the: #ffffff;
-    --chu: #1f2937;
-    --chu-phu: #6b7280;
-    --chu-xong: #9ca3af;
+    --bg-page: #f5f3ff;
+    --bg-card: #ffffff;
+    --text-primary: #1f2937;
+    --text-secondary: #6b7280;
+    --text-done: #9ca3af;
 
-    --vien-input: #ddd6fe;
-    --vien-dong: #ede9fe;
+    --border-input: #ddd6fe;
+    --border-row: #ede9fe;
 
-    --nen-xoa: #fde2e2;
-    --chu-xoa: #b91c1c;
+    --bg-delete: #fde2e2;
+    --text-delete: #b91c1c;
 
-    --bong: rgba(0, 0, 0, 0.1);
+    --shadow: rgba(0, 0, 0, 0.1);
 }
 
 * {
@@ -26,8 +26,8 @@
 
 body {
     font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-    background: var(--nen-trang);
-    color: var(--chu);
+    background: var(--bg-page);
+    color: var(--text-primary);
     min-height: 100vh;
 }
 
@@ -39,15 +39,15 @@ main {
 
 .ung-dung {
     width: 600px;
-    background: var(--nen-the);
+    background: var(--bg-card);
     border-radius: 12px;
     overflow: hidden;
-    box-shadow: 0 14px 34px var(--bong);
+    box-shadow: 0 14px 34px var(--shadow);
 }
 
 header {
-    background: var(--tim);
-    color: var(--chu-tren-tim);
+    background: var(--purple);
+    color: var(--text-on-purple);
     padding: 18px 24px;
 }
 
@@ -63,7 +63,7 @@ header p {
 
 .khu-nhap {
     padding: 20px 24px;
-    border-bottom: 1px solid var(--vien-dong);
+    border-bottom: 1px solid var(--border-row);
 }
 
 .thanh-nhap {
@@ -75,22 +75,22 @@ header p {
     flex: 1;
     padding: 12px 16px;
     font-size: 1rem;
-    color: var(--chu);
-    background: var(--nen-the);
-    border: 1px solid var(--vien-input);
+    color: var(--text-primary);
+    background: var(--bg-card);
+    border: 1px solid var(--border-input);
     border-radius: 8px;
 }
 
 .thanh-nhap input:focus {
-    outline: 2px solid var(--tim);
+    outline: 2px solid var(--purple);
     border-color: transparent;
 }
 
 .thanh-nhap button {
     padding: 0 22px;
     font-size: 1rem;
-    color: var(--chu-tren-tim);
-    background: var(--tim);
+    color: var(--text-on-purple);
+    background: var(--purple);
     border: none;
     border-radius: 8px;
     cursor: pointer;
@@ -113,7 +113,7 @@ li {
     align-items: center;
     gap: 14px;
     padding: 14px 0;
-    border-bottom: 1px dashed var(--vien-dong);
+    border-bottom: 1px dashed var(--border-row);
     cursor: pointer;
 }
 
@@ -125,7 +125,7 @@ li:last-child {
     flex-shrink: 0;
     width: 24px;
     height: 24px;
-    border: 2px solid var(--tim-vien);
+    border: 2px solid var(--purple-border);
     border-radius: 6px;
 }
 
@@ -134,20 +134,20 @@ li:last-child {
 }
 
 li.done .o-kiem {
-    background: var(--tim);
-    border-color: var(--tim);
+    background: var(--purple);
+    border-color: var(--purple);
 }
 
 li.done .ten-viec {
     text-decoration: line-through;
-    color: var(--chu-xong);
+    color: var(--text-done);
 }
 
 .nut-xoa {
     padding: 5px 12px;
     font-size: 0.9rem;
-    color: var(--chu-xoa);
-    background: var(--nen-xoa);
+    color: var(--text-delete);
+    background: var(--bg-delete);
     border: none;
     border-radius: 6px;
     cursor: pointer;
@@ -184,18 +184,18 @@ li.done .ten-viec {
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --nen-trang: #0f0a1f;
-    --nen-the: #1c1633;
-    --chu: #f3f4f6;
-    --chu-phu: #a1a1aa;
-    --chu-xong: #6b7280;
+    --bg-page: #0f0a1f;
+    --bg-card: #1c1633;
+    --text-primary: #f3f4f6;
+    --text-secondary: #a1a1aa;
+    --text-done: #6b7280;
 
-    --vien-input: #4c3b80;
-    --vien-dong: #2e2550;
+    --border-input: #4c3b80;
+    --border-row: #2e2550;
 
-    --nen-xoa: #4a1d1d;
-    --chu-xoa: #fca5a5;
+    --bg-delete: #4a1d1d;
+    --text-delete: #fca5a5;
 
-    --bong: rgba(0, 0, 0, 0.5);
+    --shadow: rgba(0, 0, 0, 0.5);
   }
 }

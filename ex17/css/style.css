@@ -1,15 +1,15 @@
 :root {
-    --nen-trang: #fff7ed;
-    --nen-the: #ffffff;
-    --vien-the: #fed7aa;
-    --mau-chinh: #c2410c;
-    --chu: #1e293b;
-    --chu-phu: #64748b;
-    --nen-input: #ffffff;
-    --vien-input: #cbd5e1;
-    --do: #dc2626;
-    --nen-do: #fef2f2;
-    --xanh: #16a34a;
+    --bg-page: #fff7ed;
+    --bg-card: #ffffff;
+    --border-card: #fed7aa;
+    --primary-color: #c2410c;
+    --text-primary: #1e293b;
+    --text-secondary: #64748b;
+    --bg-input: #ffffff;
+    --border-input: #cbd5e1;
+    --red: #dc2626;
+    --bg-red: #fef2f2;
+    --green: #16a34a;
 }
 
 * {
@@ -23,8 +23,8 @@ body {
     justify-content: center;
     align-items: center;
     padding: 24px;
-    background: var(--nen-trang);
-    color: var(--chu);
+    background: var(--bg-page);
+    color: var(--text-primary);
     font-family: Arial, Helvetica, sans-serif;
 }
 
@@ -32,19 +32,19 @@ body {
     width: 100%;
     max-width: 560px;
     padding: 28px;
-    background: var(--nen-the);
-    border: 1px solid var(--vien-the);
+    background: var(--bg-card);
+    border: 1px solid var(--border-card);
     border-radius: 12px;
 }
 
 h1 {
     margin: 0 0 4px;
-    color: var(--mau-chinh);
+    color: var(--primary-color);
 }
 
 header p {
     margin: 0 0 20px;
-    color: var(--chu-phu);
+    color: var(--text-secondary);
     font-size: 14px;
 }
 
@@ -63,21 +63,21 @@ input {
     width: 100%;
     padding: 12px;
     font-size: 16px;
-    color: var(--chu);
-    background: var(--nen-input);
-    border: 2px solid var(--vien-input);
+    color: var(--text-primary);
+    background: var(--bg-input);
+    border: 2px solid var(--border-input);
     border-radius: 8px;
     outline: none;
 }
 
 input.loi {
-    border: 2px solid var(--do);
-    background: var(--nen-do);
+    border: 2px solid var(--red);
+    background: var(--bg-red);
 }
 
 input.ok {
-    border: 2px solid var(--xanh);
-    background: var(--nen-input);
+    border: 2px solid var(--green);
+    background: var(--bg-input);
 }
 
 .tb {
@@ -87,11 +87,11 @@ input.ok {
 }
 
 .tb.loi {
-  color: var(--do);
+  color: var(--red);
 }
 
 .tb.ok {
-  color: var(--xanh);
+  color: var(--green);
 }
 
 button {
@@ -100,7 +100,7 @@ button {
     padding: 14px;
     font-size: 16px;
     color: #ffffff;
-    background: var(--mau-chinh);
+    background: var(--primary-color);
     border: none;
     border-radius: 8px;
     cursor: pointer;
@@ -125,13 +125,13 @@ button:hover {
 
 @media (prefers-color-scheme: dark) {
     :root {
-        --nen-trang: #1c1917;
-        --nen-the: #292524;
-        --vien-the: #7c2d12;
-        --chu: #f5f5f4;
-        --chu-phu: #a8a29e;
-        --nen-input: #1c1917;
-        --vien-input: #57534e;
-        --nen-do: #450a0a;
+        --bg-page: #1c1917;
+        --bg-card: #292524;
+        --border-card: #7c2d12;
+        --text-primary: #f5f5f4;
+        --text-secondary: #a8a29e;
+        --bg-input: #1c1917;
+        --border-input: #57534e;
+        --bg-red: #450a0a;
     }
 }
