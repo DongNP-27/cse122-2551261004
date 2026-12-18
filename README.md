@@ -33,6 +33,12 @@ Kho mã nguồn gồm các bài thực hành HTML và CSS, được tổ chức 
 - `ex11`: Thư viện ảnh Việt Nam với lưới `figure` / `figcaption` responsive.
 - `ex12`: Trang lịch Vạn Niên, hiển thị thứ trong tuần và kiểm tra ngày hợp lệ.
 - `ex13`: Đồng hồ điện tử hiển thị thời gian thực bằng chữ số GIF và lời chào theo buổi.
+- `ex14`: Trang 6 kỳ quan thiên nhiên Việt Nam hiển thị danh sách bằng JavaScript.
+- `ex15`: Máy tính bỏ túi với giao diện bàn phím và xử lý phép tính bằng JavaScript.
+- `ex16`: Ứng dụng danh sách việc cần làm (To-do list) bằng JavaScript.
+- `ex17`: Biểu mẫu đăng ký tài khoản với kiểm tra dữ liệu đầu vào bằng JavaScript.
+- `ex18`: Trang bài viết giới thiệu "Bông điên điển – Món ngon mùa nước nổi".
+- `ex19`: Trang bài viết giới thiệu "Mũi Né – Huyền bí và quyến rũ".
 
 ## Cấu trúc thư mục hiện có
 
@@ -149,6 +155,61 @@ cse122-2551261004/
 │   │   └── haicham.gif
 │   ├── js/
 │   │   └── script.js
+│   ├── .gitignore
+│   ├── index.html
+│   └── README.md
+├── ex14/
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   │   ├── 1-vinh-ha-long.jpg
+│   │   ├── 2-son-doong.jpg
+│   │   ├── 3-thac-ban-gioc.jpg
+│   │   ├── 4-fansipan.jpg
+│   │   ├── 5-mekong.jpg
+│   │   └── 6-phong-nha.jpg
+│   ├── js/
+│   │   └── script.js
+│   ├── .gitignore
+│   ├── index.html
+│   └── README.md
+├── ex15/
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   ├── .gitignore
+│   ├── index.html
+│   └── README.md
+├── ex16/
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   ├── .gitignore
+│   ├── index.html
+│   └── README.md
+├── ex17/
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   ├── .gitignore
+│   ├── index.html
+│   └── README.md
+├── ex18/
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   │   └── Diendien.jpg
+│   ├── .gitignore
+│   ├── index.html
+│   └── README.md
+├── ex19/
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   │   └── muine.jpg
 │   ├── .gitignore
 │   ├── index.html
 │   └── README.md
