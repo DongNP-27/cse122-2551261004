@@ -38,3 +38,16 @@ function render() {
     }).length;
     chanTrang.textContent = "Còn " + conLai + " việc chưa hoàn thành";
 }
+
+form.addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    const ten = oNhap.value.trim();
+    if (ten === "") return;
+
+    congViec.push({ id: Date.now(), ten: ten, done: false });
+
+    oNhap.value = "";
+    oNhap.focus();
+    render();
+});
