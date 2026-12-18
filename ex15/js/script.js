@@ -61,6 +61,17 @@ function tinh(chuoi) {
     if (i !== tokens.length) throw new Error("Biểu thức sai");
     if (!isFinite(kq)) throw new Error("Kết quả vô cực");
 
-    // toFixed để tránh 0.1+0.2 = 0.30000000000000004
     return Number(kq.toFixed(10));
+}
+
+function capNhat() {
+    phepTinhEl.textContent = bieuThuc;
+    if (bieuThuc === "") {
+        ketQuaEl.textContent = "0";
+        return;
+    }
+    try {
+        ketQuaEl.textContent = tinh(bieuThuc);
+    } catch {
+    }
 }
