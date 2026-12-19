@@ -16,6 +16,20 @@ Kho mã nguồn gồm các bài thực hành HTML và CSS, được tổ chức 
 ## Cách sử dụng
 
 - **Chạy bằng Live Server (khuyên dùng):** Mở file `index.html` ở thư mục gốc hoặc trong từng thư mục bài tập (ví dụ `ex01/index.html`), sau đó nhấn **Go Live** ở thanh trạng thái góc dưới bên phải VS Code (hoặc chuột phải vào file `index.html` chọn **Open with Live Server**).
+- **Chạy nhanh bằng dòng lệnh:**
+  ```bash
+  npx live-server
+  ```
+  Hoặc chạy cho từng bài tập (ví dụ `ex18`):
+  ```bash
+  cd ex18
+  npx live-server
+  ```
+  *(Nếu dùng PowerShell trên Windows bị chặn script, chạy `npx.cmd live-server` hoặc dùng Git Bash / Command Prompt).*
+  Hoặc dùng Python:
+  ```bash
+  python -m http.server 5500
+  ```
 - **Mở trực tiếp:** Mở file `/index.html` bằng trình duyệt để xem trang. Các file CSS và tài nguyên của từng bài nằm trong thư mục tương ứng.
 
 ## Nội dung các bài hiện có
