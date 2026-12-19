@@ -18,6 +18,16 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 ## Cách sử dụng
 
 - **Chạy bằng Live Server (khuyên dùng):** Mở `index.html`, nhấn **Go Live** ở góc dưới bên phải VS Code hoặc chuột phải vào file và chọn **Open with Live Server**.
+- **Chạy nhanh bằng dòng lệnh:**
+  ```bash
+  cd ex19
+  npx live-server
+  ```
+  *(Nếu dùng PowerShell trên Windows bị chặn script, chạy `npx.cmd live-server` hoặc dùng Git Bash / Command Prompt).*
+  Hoặc dùng Python:
+  ```bash
+  python -m http.server 5500
+  ```
 - **Mở trực tiếp:** Mở `index.html` bằng trình duyệt để xem trang bài viết.
 
 ## Tệp chính
@@ -25,6 +35,10 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 - `index.html`: cấu trúc bài viết và hình ảnh minh họa đồi cát Mũi Né.
 - `css/style.css`: giao diện, bố cục trang và định dạng văn bản.
 - `images/muine.jpg`: hình ảnh minh họa đồi cát Mũi Né.
+
+## Nguồn ảnh
+
+- `muine.jpg`: [kkday.com](https://www.kkday.com/vi/blog/wp-content/uploads/0sm6ao7xebt1693753714201.jpg)
 
 ## Tác giả và liên hệ
 
