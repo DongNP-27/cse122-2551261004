@@ -18,6 +18,16 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 ## Cách sử dụng
 
 - **Chạy bằng Live Server (khuyên dùng):** Mở `index.html`, nhấn **Go Live** ở góc dưới bên phải VS Code hoặc chuột phải vào file và chọn **Open with Live Server**.
+- **Chạy nhanh bằng dòng lệnh:**
+  ```bash
+  cd ex18
+  npx live-server
+  ```
+  *(Nếu dùng PowerShell trên Windows bị chặn script, chạy `npx.cmd live-server` hoặc dùng Git Bash / Command Prompt).*
+  Hoặc dùng Python:
+  ```bash
+  python -m http.server 5500
+  ```
 - **Mở trực tiếp:** Mở `index.html` bằng trình duyệt để xem trang bài viết.
 
 ## Tệp chính
@@ -25,6 +35,10 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 - `index.html`: cấu trúc bài viết, hình ảnh minh họa và danh sách món ngon miền Nam.
 - `css/style.css`: giao diện, bố cục bài viết và phần danh sách bên cạnh.
 - `images/Diendien.jpg`: hình ảnh minh họa bông điên điển.
+
+## Nguồn ảnh
+
+- `Diendien.jpg`: [trucvufarm.com.vn](https://trucvufarm.com.vn/wp-content/uploads/2025/10/hat-giong-bong-dien-dien-mien-tay-sesbania-aculata-1-jpg-201812022234517A0DizDnkw.jpg)
 
 ## Tác giả và liên hệ
 
