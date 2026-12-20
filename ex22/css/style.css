@@ -97,3 +97,10 @@ code {
     font-family: Consolas, monospace;
     transition: background 0.4s ease, border-color 0.4s ease;
 }
+
+.chan-trang {
+    max-width: 900px;
+    margin: 24px auto 0;
+    font-size: 14px;
+    opacity: 0.8;
+}
