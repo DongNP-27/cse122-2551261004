@@ -84,3 +84,13 @@ img {
 .menu__list a:hover {
     background-color: var(--color-menu-hover);
 }
+
+.main {
+  grid-area: main;
+  padding: 20px;
+}
+
+.main__heading {
+  margin: 0 0 16px;
+  color: var(--color-heading);
+}
