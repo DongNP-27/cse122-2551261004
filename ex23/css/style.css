@@ -13,3 +13,16 @@
     --img-height: 180px;
     --transition: 0.4s ease;
 }
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", system-ui, sans-serif;
+    background: var(--color-bg);
+    color: var(--color-text);
+    padding: 24px;
+}
