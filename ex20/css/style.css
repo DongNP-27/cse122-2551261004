@@ -140,3 +140,13 @@ main { width: 100%; max-width: 720px; }
     border-color: var(--color-accent);
     color: var(--color-accent-text);
 }
+
+@media (max-width: 600px) {
+  .dau-trang h1 { font-size: 1.25rem; }
+  .chu-nghe-thuat { font-size: 1.5rem; }
+  .thanh-nut button { padding: .4rem .7rem; font-size: .85rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anh, .thanh-nut button { transition: none; }
+}
