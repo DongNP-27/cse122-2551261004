@@ -12,6 +12,55 @@
     <header>
       <h1 class="text-center fg-primary fw-bold mb-7">Khám phá điểm đến</h1>
     </header>
+
+    <section aria-label="Hình ảnh điểm đến">
+      <div id="trinh" class="carousel carousel-overlay slide rounded overflow-hidden shadow" data-bs-autoplay="true">
+        <div class="carousel-inner">
+          <figure class="carousel-item active m-0">
+            <img src="images/1-vinh-ha-long.jpg" class="d-block w-100 slide-img"
+                 alt="Hàng dừa bên bờ Vịnh Hạ Long, xa xa là các đảo đá vôi"
+                 width="900" height="370" fetchpriority="high">
+            <figcaption class="slide-caption">
+              <strong>Vịnh Hạ Long</strong><br>Kỳ quan thiên nhiên thế giới
+            </figcaption>
+          </figure>
+
+          <figure class="carousel-item m-0">
+            <img src="images/2-son-doong.jpg" class="d-block w-100 slide-img"
+                 alt="Lòng hang Sơn Đoòng với vòm đá khổng lồ"
+                 width="900" height="370" loading="lazy">
+            <figcaption class="slide-caption">
+              <strong>Hang Sơn Đoòng</strong><br>Hang động tự nhiên lớn bậc nhất thế giới
+            </figcaption>
+          </figure>
+
+          <figure class="carousel-item m-0">
+            <img src="images/3-thacban-gioc.jpg" class="d-block w-100 slide-img"
+                 alt="Thác Bản Giốc đổ nhiều tầng giữa núi rừng Cao Bằng"
+                 width="900" height="370" loading="lazy">
+            <figcaption class="slide-caption">
+              <strong>Thác Bản Giốc</strong><br>Thác nước hùng vĩ nơi biên giới
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="carousel-overlay-controls">
+          <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button" data-bs-target="#trinh" data-bs-slide="prev">
+            <span class="carousel-icon-prev" aria-hidden="true"></span>
+            <span class="visually-hidden">Ảnh trước</span>
+          </button>
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#trinh" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Ảnh 1"></button>
+            <button type="button" data-bs-target="#trinh" data-bs-slide-to="1" aria-label="Ảnh 2"></button>
+            <button type="button" data-bs-target="#trinh" data-bs-slide-to="2" aria-label="Ảnh 3"></button>
+          </div>
+          <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button" data-bs-target="#trinh" data-bs-slide="next">
+            <span class="carousel-icon-next" aria-hidden="true"></span>
+            <span class="visually-hidden">Ảnh sau</span>
+          </button>
+        </div>
+      </div>
+    </section>
   </main>
 </body>
 </html>
