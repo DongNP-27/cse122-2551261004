@@ -4,7 +4,7 @@
     --color-text: #1e2438;
     --color-text-muted: #64708a;
     --color-border: #e3e7f1;
-    --color-primary: #4f46e5;        /* chàm */
+    --color-primary: #4f46e5;
     --color-primary-text: #ffffff;
     --color-badge-bg: #e8e8fb;
     --color-btn-bg: #eff2f7;
@@ -54,7 +54,7 @@ body {
 
 .plan {
     display: flex;
-    flex-direction: column;   /* xếp dọc để đẩy nút xuống đáy */
+    flex-direction: column;
     align-items: center;
     text-align: center;
     background: var(--color-surface);
