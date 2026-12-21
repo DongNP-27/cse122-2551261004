@@ -53,6 +53,11 @@ Kho mã nguồn gồm các bài thực hành HTML và CSS, được tổ chức 
 - `ex17`: Biểu mẫu đăng ký tài khoản với kiểm tra dữ liệu đầu vào bằng JavaScript.
 - `ex18`: Trang bài viết giới thiệu "Bông điên điển – Món ngon mùa nước nổi".
 - `ex19`: Trang bài viết giới thiệu "Mũi Né – Huyền bí và quyến rũ".
+- `ex20`: Trang minh họa hiệu ứng ảnh với CSS3.
+- `ex21`: Trang hệ thống bài tập Lập trình Web.
+- `ex22`: Trang minh họa chế độ Tối / Sáng (Dark / Light Theme) bằng CSS Variables và JavaScript.
+- `ex23`: Thư viện ảnh với hiệu ứng Hover.
+- `ex24`: Trang bảng giá khoá học.
 
 ## Cấu trúc thư mục hiện có
 
@@ -224,6 +229,54 @@ cse122-2551261004/
 │   │   └── style.css
 │   ├── images/
 │   │   └── muine.jpg
+│   ├── .gitignore
+│   ├── index.html
+│   └── README.md
+├── ex20/
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   │   └── hoahong.gif
+│   ├── js/
+│   │   └── script.js
+│   ├── .gitignore
+│   ├── index.html
+│   └── README.md
+├── ex21/
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   │   ├── LogoTT.gif
+│   │   ├── Nen_banner.jpg
+│   │   ├── Qcao01.gif
+│   │   └── Qcao02.gif
+│   ├── .gitignore
+│   ├── index.html
+│   └── README.md
+├── ex22/
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   ├── .gitignore
+│   ├── index.html
+│   └── README.md
+├── ex23/
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   │   ├── 1-vinh-ha-long.jpg
+│   │   ├── 2-son-doong.jpg
+│   │   ├── 3-thac-ban-gioc.jpg
+│   │   ├── 4-fansipan.jpg
+│   │   ├── 5-mekong.jpg
+│   │   └── 6-phong-nha.jpg
+│   ├── .gitignore
+│   ├── index.html
+│   └── README.md
+├── ex24/
+│   ├── css/
+│   │   └── style.css
 │   ├── .gitignore
 │   ├── index.html
 │   └── README.md
