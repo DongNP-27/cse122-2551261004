@@ -4,8 +4,8 @@ const cacNut = document.querySelectorAll(".thanh-nut button");
 cacNut.forEach((nut) => {
     nut.addEventListener("click", () => {
         cacNut.forEach((n) => {
-        n.classList.remove("active");
-        n.setAttribute("aria-pressed", "false");
+            n.classList.remove("active");
+            n.setAttribute("aria-pressed", "false");
         });
 
         nut.classList.add("active");
