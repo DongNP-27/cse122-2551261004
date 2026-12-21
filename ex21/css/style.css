@@ -164,3 +164,15 @@ img {
         justify-content: center;
     }
 }
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-bg: #121212;
+        --color-surface: #1e1e1e;
+        --color-text: #eaeaea;
+        --color-heading: #ef5350;
+        --color-border: #333333;
+        --color-highlight: #5c4a00;
+        --color-highlight-text: #ffe9a8;
+    }
+}
