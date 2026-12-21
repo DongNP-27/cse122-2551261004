@@ -124,3 +124,14 @@ img {
 .topics__list a:hover {
     text-decoration: underline;
 }
+
+.exercise {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    padding: 16px;
+}
+
+.exercise__result {
+    text-align: center;
+}
