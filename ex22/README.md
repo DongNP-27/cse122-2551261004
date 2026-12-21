@@ -1,0 +1,42 @@
+# Bài tập HTML và CSS - Bài 22: Chế độ Tối / Sáng (Dark / Light Theme)
+
+## Mô tả
+
+Trang giới thiệu và minh họa tính năng chuyển đổi chế độ Tối / Sáng sử dụng biến CSS (CSS Variables), chuyển màu mượt và JavaScript.
+
+## Minh họa
+
+![Ảnh minh họa](images/page_illustration.jpg)
+
+## Cài đặt
+
+Không cần cài đặt thư viện hay công cụ build. Để chạy trang và tự động tải lại khi chỉnh sửa:
+
+1. Mở thư mục bài tập bằng Visual Studio Code.
+2. Cài đặt extension **Live Server** (tác giả: *Ritwick Dey*) từ mục Extensions (`Ctrl + Shift + X`).
+
+## Cách sử dụng
+
+- **Chạy bằng Live Server (khuyên dùng):** Mở `index.html`, nhấn **Go Live** ở góc dưới bên phải VS Code hoặc chuột phải vào file và chọn **Open with Live Server**.
+- **Chạy nhanh bằng dòng lệnh:**
+  ```bash
+  cd ex22
+  npx live-server
+  ```
+  *(Nếu dùng PowerShell trên Windows bị chặn script, chạy `npx.cmd live-server` hoặc dùng Git Bash / Command Prompt).*
+  Hoặc dùng Python:
+  ```bash
+  python -m http.server 5500
+  ```
+- **Mở trực tiếp:** Mở `index.html` bằng trình duyệt để xem và thử chuyển đổi theme.
+
+## Tệp chính
+
+- `index.html`: cấu trúc trang giới thiệu chế độ Tối / Sáng.
+- `css/style.css`: định nghĩa biến CSS và hiệu ứng chuyển màu mượt giữa hai chế độ.
+- `js/script.js`: xử lý chuyển đổi giữa chế độ Tối và Sáng.
+
+## Tác giả và liên hệ
+
+Repository: [DongNP-27/cse122-2551261004](https://github.com/DongNP-27/cse122-2551261004)
+
