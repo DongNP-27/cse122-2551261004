@@ -129,3 +129,19 @@ body {
     background: var(--color-primary);
     color: var(--color-primary-text);
 }
+
+.plan.hot {
+  border: 2px solid var(--color-primary);
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-hot);
+}
+
+@media (max-width: 768px) {
+    .plans {
+        grid-template-columns: 1fr;
+    }
+
+    .plan.hot {
+        transform: none;
+    }
+}
