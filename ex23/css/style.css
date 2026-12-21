@@ -97,3 +97,8 @@ body {
     font-size: 0.8rem;
     transition: max-height var(--transition), opacity var(--transition);
 }
+
+.o-anh:hover .lop-phu span {
+    max-height: 3em;
+    opacity: 1;
+}
