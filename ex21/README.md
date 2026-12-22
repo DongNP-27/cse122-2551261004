@@ -36,6 +36,13 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 - `css/style.css`: định dạng giao diện và bố cục trang.
 - `images/`: chứa logo (`LogoTT.gif`), nền banner (`Nen_banner.jpg`) và ảnh quảng cáo (`Qcao01.gif`, `Qcao02.gif`).
 
+## Nguồn ảnh
+
+- `images/LogoTT.gif`: [Flaticon Animated Icons](https://cdn-icons-gif.flaticon.com/14447/14447657.gif)
+- `images/Nen_banner.jpg`: [iStock](https://media.istockphoto.com/id/1395283934/vector/seamless-background-pattern-from-geometric-shapes-the-pattern-is-evenly-filled-with-black.jpg)
+- `images/Qcao01.gif`: [Kraft GIF](https://vptaylo.wordpress.com/wp-content/uploads/2014/11/kraft-gif.gif)
+- `images/Qcao02.gif`: [Neiman Marcus GIF](https://mailbakery.s3.amazonaws.com/wp-content/uploads/2015/06/26160320/neiman_marcus.gif)
+
 ## Tác giả và liên hệ
 
 Repository: [DongNP-27/cse122-2551261004](https://github.com/DongNP-27/cse122-2551261004)
