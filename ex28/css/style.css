@@ -18,3 +18,9 @@ body.bg-1 {
 
 .container.page { max-width: 900px; }
 h1.fg-primary { color: var(--primary); }
+
+.slide-img {
+  height: auto;
+  aspect-ratio: 90 / 37;
+  object-fit: cover;          /* cắt ảnh cho vừa khung, không méo */
+}
