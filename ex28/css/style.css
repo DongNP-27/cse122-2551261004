@@ -10,3 +10,8 @@
   --caption-bg: rgba(0, 0, 0, 0.55);
   --caption-text: #ffffff;
 }
+
+body.bg-1 { 
+    background-color: var(--page-bg); 
+    color: var(--text); 
+}
