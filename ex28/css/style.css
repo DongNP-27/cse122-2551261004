@@ -27,3 +27,17 @@ h1.fg-primary { color: var(--primary); }
 
 #trinh { --bs-carousel-indicator-bg: var(--caption-text); }
 .carousel-item { position: relative; }
+
+.slide-caption {
+  position: absolute;
+  bottom: 3.5rem;             /* chừa chỗ cho nút và chấm */
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: calc(100% - 2rem);
+  padding: 0.25rem 1rem;
+  border-radius: 0.5rem;
+  text-align: center;
+  background: var(--caption-bg);
+  color: var(--caption-text);
+}
