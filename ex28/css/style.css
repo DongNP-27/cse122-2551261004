@@ -24,3 +24,6 @@ h1.fg-primary { color: var(--primary); }
   aspect-ratio: 90 / 37;
   object-fit: cover;          /* cắt ảnh cho vừa khung, không méo */
 }
+
+#trinh { --bs-carousel-indicator-bg: var(--caption-text); }
+.carousel-item { position: relative; }
