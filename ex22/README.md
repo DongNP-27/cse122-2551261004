@@ -8,6 +8,13 @@ Trang giới thiệu và minh họa tính năng chuyển đổi chế độ Tố
 
 ![Ảnh minh họa](images/page_illustration.jpg)
 
+## Kỹ thuật đã dùng
+
+- **CSS Variables (`:root` và `body.toi`)**: Khai báo bộ biến màu cho chế độ sáng và ghi đè khi có class `.toi`.
+- **CSS `transition`**: Chuyển đổi mượt mà màu nền, màu chữ, viền và vị trí nút gạt (`transform: translateX(32px)`).
+- **Flexbox**: Bố cục phần đầu trang (`.thanh-dau`) và danh sách thẻ nội dung (`.noi-dung`).
+- **JavaScript DOM & `localStorage`**: Bắt sự kiện click nút gạt để bật/tắt class `.toi`, cập nhật `aria-checked`, nội dung trạng thái và lưu lựa chọn vào `localStorage` (kèm nhận diện `prefers-color-scheme: dark`).
+
 ## Cài đặt
 
 Không cần cài đặt thư viện hay công cụ build. Để chạy trang và tự động tải lại khi chỉnh sửa:

@@ -8,6 +8,14 @@ Trang giao diện hệ thống bài tập Lập trình Web với banner, logo, c
 
 ![Ảnh minh họa](images/page_illustration.jpg)
 
+## Kỹ thuật đã dùng
+
+- **HTML5 ngữ nghĩa**: Sử dụng `<header>`, `<nav>`, `<main>`, `<article>`, `<aside>` để phân chia bố cục rõ ràng.
+- **CSS Grid (`grid-template-areas`)**: Chia bố cục tổng thể gồm `banner`, `menu`, `main` và `qc`.
+- **Flexbox**: Căn chỉnh logo và tiêu đề trong phần `.banner`.
+- **CSS Variables (`:root`)**: Quản lý tập trung màu sắc, kích thước sidebar/ads, khoảng cách và bo góc.
+- **Hiệu ứng & nền**: Dùng `linear-gradient` cho menu và kết hợp ảnh nền banner (`center / cover no-repeat`).
+
 ## Cài đặt
 
 Không cần cài đặt thư viện hay công cụ build. Để chạy trang và tự động tải lại khi chỉnh sửa:
