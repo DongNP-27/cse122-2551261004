@@ -13,3 +13,14 @@ body {
 }
 
 .navbar { background-color: var(--primary-color); }
+
+.hero,
+.card {
+  background-color: var(--surface-background);
+  color: var(--text-color);
+}
+
+.card-img-top {
+  height: 180px;
+  object-fit: cover;
+}
