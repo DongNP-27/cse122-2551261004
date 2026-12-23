@@ -16,5 +16,5 @@ form.addEventListener('submit', function (e) {
 });
 
 form.addEventListener('reset', function () {
-  ketQua.classList.add('d-none');
+    ketQua.classList.add('d-none');
 });
