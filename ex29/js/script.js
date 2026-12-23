@@ -1,11 +1,11 @@
 const items = [...document.querySelectorAll('.page-item')];
-const pages = items.slice(1, -1);   // trang 1, 2, 3
+const pages = items.slice(1, -1);
 const prev = items[0];
 const next = items.at(-1);
 
 pages.forEach((page, i) => {
   page.addEventListener('click', (e) => {
-    e.preventDefault();             // không nhảy lên đầu trang
+    e.preventDefault();
 
     pages.forEach((p) => {
       p.classList.remove('active');

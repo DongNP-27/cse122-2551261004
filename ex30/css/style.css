@@ -13,18 +13,18 @@
   --sidebar-bg: var(--black);
 }
 
-body { 
-    background-color: var(--page-bg); 
-    color: var(--text-color); 
+body {
+    background-color: var(--page-bg);
+    color: var(--text-color);
 }
 
-.sidebar { 
-    width: 230px; 
-    background-color: var(--sidebar-bg); 
+.sidebar {
+    width: 230px;
+    background-color: var(--sidebar-bg);
 }
-.sidebar .nav-link.active { 
-    background-color: var(--blue); 
-    color: var(--white); 
+.sidebar .nav-link.active {
+    background-color: var(--blue);
+    color: var(--white);
 }
 
 .card, .list-group-item { background-color: var(--card-bg); color: var(--text-color); }
@@ -48,14 +48,14 @@ body {
   .layout { align-content: flex-start; }
   .sidebar { width: 100%; }
   main.col { flex-basis: 100%; }
-  .sidebar .nav { 
-    flex-direction: row; 
-    flex-wrap: wrap; 
+  .sidebar .nav {
+    flex-direction: row;
+    flex-wrap: wrap;
     }
   .sidebar .nav-link.w-100 { width: auto; }
-  .page-header { 
+  .page-header {
     flex-wrap: wrap;
-    gap: 1rem; 
+    gap: 1rem;
     }
 }
 

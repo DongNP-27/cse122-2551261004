@@ -15,9 +15,9 @@
   --hover: #e6f0fd;
 }
 
-body { 
-    background-color: var(--page-bg); 
-    color: var(--text); 
+body {
+    background-color: var(--page-bg);
+    color: var(--text);
 }
 
 .card {
@@ -66,9 +66,9 @@ body {
 
 @media (max-width: 576px) {
   .card-body { padding: 1rem !important; }
-  header { 
-    flex-direction: column; 
-    gap: 0.75rem; 
+  header {
+    flex-direction: column;
+    gap: 0.75rem;
     text-align: center; }
 }
 

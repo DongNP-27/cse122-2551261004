@@ -1,5 +1,5 @@
 :root {
-  color-scheme: light dark; /* cho Bootstrap biết web có 2 chế độ */
+  color-scheme: light dark;
   --page-bg: #f6f7f9;
   --card-bg: #ffffff;
   --text-color: #1f2328;
@@ -43,7 +43,7 @@ body {
 
   .form-actions {
     display: flex;
-    flex-direction: column-reverse; /* nút Đăng ký lên trên */
+    flex-direction: column-reverse;
     gap: 0.5rem;
   }
 

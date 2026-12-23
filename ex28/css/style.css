@@ -11,9 +11,9 @@
   --caption-text: #ffffff;
 }
 
-body.bg-1 { 
-    background-color: var(--page-bg); 
-    color: var(--text); 
+body.bg-1 {
+    background-color: var(--page-bg);
+    color: var(--text);
 }
 
 .container.page { max-width: 900px; }
@@ -22,7 +22,7 @@ h1.fg-primary { color: var(--primary); }
 .slide-img {
   height: auto;
   aspect-ratio: 90 / 37;
-  object-fit: cover;          /* cắt ảnh cho vừa khung, không méo */
+  object-fit: cover;
 }
 
 #trinh { --bs-carousel-indicator-bg: var(--caption-text); }
@@ -30,7 +30,7 @@ h1.fg-primary { color: var(--primary); }
 
 .slide-caption {
   position: absolute;
-  bottom: 3.5rem;             /* chừa chỗ cho nút và chấm */
+  bottom: 3.5rem;
   left: 50%;
   transform: translateX(-50%);
   width: max-content;
@@ -42,13 +42,13 @@ h1.fg-primary { color: var(--primary); }
   color: var(--caption-text);
 }
 
-.nav-pills .nav-link { 
-  color: var(--text); 
-  border-radius: 999px; 
+.nav-pills .nav-link {
+  color: var(--text);
+  border-radius: 999px;
 }
-.nav-pills .nav-link.active { 
-  background: var(--accent); 
-  color: var(--on-accent); 
+.nav-pills .nav-link.active {
+  background: var(--accent);
+  color: var(--on-accent);
 }
 
 .info-box {
