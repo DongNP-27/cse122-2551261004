@@ -55,3 +55,9 @@ h1.fg-primary { color: var(--primary); }
   background: var(--surface);
   border: 1px solid var(--border);
 }
+
+@media (max-width: 576px) {
+  h1 { font-size: 1.75rem; }
+  .slide-img { aspect-ratio: 4 / 3; }
+  .slide-caption { font-size: 0.8rem; }
+}
