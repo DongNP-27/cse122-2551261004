@@ -41,3 +41,13 @@ h1.fg-primary { color: var(--primary); }
   background: var(--caption-bg);
   color: var(--caption-text);
 }
+
+.nav-pills .nav-link { 
+  color: var(--text); 
+  border-radius: 999px; 
+}
+.nav-pills .nav-link.active { 
+  background: var(--accent); 
+  color: var(--on-accent); 
+}
+
