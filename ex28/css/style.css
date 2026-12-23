@@ -7,8 +7,6 @@
     --primary: #0069c7;
     --accent: #0a84ff;
     --on-accent: #ffffff;
-    --caption-bg: rgba(0, 0, 0, 0.55);
-    --caption-text: #ffffff;
 }
 
 body.bg-1 {
@@ -22,23 +20,6 @@ h1.fg-primary { color: var(--primary); }
 .slide-img {
     height: 360px;
     object-fit: cover;
-}
-
-#trinh { --bs-carousel-indicator-bg: var(--caption-text); }
-.carousel-item { position: relative; }
-
-.slide-caption {
-    position: absolute;
-    bottom: 3.5rem;
-    left: 50%;
-    transform: translateX(-50%);
-    width: max-content;
-    max-width: calc(100% - 2rem);
-    padding: 0.25rem 1rem;
-    border-radius: 0.5rem;
-    text-align: center;
-    background: var(--caption-bg);
-    color: var(--caption-text);
 }
 
 .nav-pills .nav-link {
@@ -57,7 +38,6 @@ h1.fg-primary { color: var(--primary); }
 
 @media (max-width: 576px) {
     h1 { font-size: 1.75rem; }
-    .slide-caption { font-size: 0.8rem; }
 }
 
 @media (prefers-color-scheme: dark) {
@@ -69,6 +49,5 @@ h1.fg-primary { color: var(--primary); }
         --primary: #6cb6ff;
         --accent: #3395ff;
         --on-accent: #08111c;
-        --caption-bg: rgba(0, 0, 0, 0.7);
     }
 }
