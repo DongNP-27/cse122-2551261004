@@ -7,6 +7,7 @@
     --primary: #0069c7;
     --accent: #0a84ff;
     --on-accent: #ffffff;
+    --indicator: #ffffff;
 }
 
 body.bg-1 {
@@ -16,11 +17,18 @@ body.bg-1 {
 
 .container.page { max-width: 900px; }
 h1.fg-primary { color: var(--primary); }
+#trinh { --bs-carousel-indicator-bg: var(--indicator); }
 
 .slide-img {
     height: 360px;
     object-fit: cover;
 }
+
+.carousel-item > figcaption {
+    max-width: calc(100% - 2rem);
+}
+
+figcaption h5 { margin-bottom: 0.25rem; }
 
 .nav-pills .nav-link {
     color: var(--text);
@@ -33,6 +41,7 @@ h1.fg-primary { color: var(--primary); }
 
 @media (max-width: 576px) {
     h1 { font-size: 1.75rem; }
+    .carousel-item > figcaption { font-size: 0.8rem; }
 }
 
 @media (prefers-color-scheme: dark) {
