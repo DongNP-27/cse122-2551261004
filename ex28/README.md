@@ -36,3 +36,8 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
   python -m http.server 5500
   ```
 - **Mở trực tiếp:** Mở `index.html` bằng trình duyệt để xem trang.
+
+## Tệp chính
+
+- `index.html`: Cấu trúc trang trình chiếu điểm đến du lịch.
+- `css/style.css`: Tùy chỉnh kích thước ảnh và giao diện Carousel.
