@@ -42,3 +42,7 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 - `index.html`: Cấu trúc trang danh lam thắng cảnh và hộp thoại chi tiết.
 - `css/style.css`: Tùy chỉnh giao diện bổ sung cho Bootstrap.
 - `js/script.js`: Xử lý truyền dữ liệu vào hộp thoại khi nhấn xem chi tiết.
+
+## Tác giả và liên hệ
+
+Repository: [DongNP-27/cse122-2551261004](https://github.com/DongNP-27/cse122-2551261004)

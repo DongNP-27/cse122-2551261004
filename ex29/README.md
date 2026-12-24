@@ -42,3 +42,7 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 - `index.html`: Cấu trúc trang bảng kết quả học tập sinh viên.
 - `css/style.css`: Tùy chỉnh giao diện bổ sung cho Bootstrap.
 - `js/script.js`: Xử lý tương tác cho bảng kết quả học tập.
+
+## Tác giả và liên hệ
+
+Repository: [DongNP-27/cse122-2551261004](https://github.com/DongNP-27/cse122-2551261004)
