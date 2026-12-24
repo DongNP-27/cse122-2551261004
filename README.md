@@ -58,6 +58,12 @@ Kho mã nguồn gồm các bài thực hành HTML và CSS, được tổ chức 
 - `ex22`: Trang minh họa chế độ Tối / Sáng (Dark / Light Theme) bằng CSS Variables và JavaScript.
 - `ex23`: Thư viện ảnh với hiệu ứng Hover.
 - `ex24`: Trang bảng giá khoá học.
+- `ex25`: Trang giới thiệu các điểm du lịch Việt Nam (CSE.TLU Travel) với Bootstrap Navbar, Drawer và Grid 12 cột.
+- `ex26`: Trang biểu mẫu đăng ký Câu lạc bộ Lập trình Web với Bootstrap Form và kiểm tra dữ liệu.
+- `ex27`: Trang trưng bày danh lam thắng cảnh dạng thẻ (Card) kết hợp hộp thoại (Dialog) chi tiết.
+- `ex28`: Trang trình chiếu hình ảnh các điểm đến du lịch (Carousel) kèm chú thích nổi.
+- `ex29`: Trang hiển thị bảng kết quả học tập sinh viên với bảng đáp ứng và nhãn trạng thái.
+- `ex30`: Trang bảng điều khiển quản trị học phần Web (CSE.TLU Admin) với Sidebar, thẻ thống kê và thanh tiến trình.
 
 ## Cấu trúc thư mục hiện có
 
@@ -277,6 +283,69 @@ cse122-2551261004/
 ├── ex24/
 │   ├── css/
 │   │   └── style.css
+│   ├── .gitignore
+│   ├── index.html
+│   └── README.md
+├── ex25/
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   │   ├── 1-vinh-ha-long.jpg
+│   │   ├── 3-thac-ban-gioc.jpg
+│   │   ├── 4-fansipan.jpg
+│   │   └── page_illustration.jpg
+│   ├── .gitignore
+│   ├── index.html
+│   └── README.md
+├── ex26/
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   │   └── page_illustration.jpg
+│   ├── js/
+│   │   └── script.js
+│   ├── .gitignore
+│   ├── index.html
+│   └── README.md
+├── ex27/
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   │   ├── 2-son-doong.jpg
+│   │   ├── 5-mekong.jpg
+│   │   ├── 6-phong-nha.jpg
+│   │   └── page_illustration.jpg
+│   ├── js/
+│   │   └── script.js
+│   ├── .gitignore
+│   ├── index.html
+│   └── README.md
+├── ex28/
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   │   ├── 1-vinh-ha-long.jpg
+│   │   ├── 2-son-doong.jpg
+│   │   ├── 3-thac-ban-gioc.jpg
+│   │   └── page_illustration.jpg
+│   ├── .gitignore
+│   ├── index.html
+│   └── README.md
+├── ex29/
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   │   └── page_illustration.jpg
+│   ├── js/
+│   │   └── script.js
+│   ├── .gitignore
+│   ├── index.html
+│   └── README.md
+├── ex30/
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   │   └── page_illustration.jpg
 │   ├── .gitignore
 │   ├── index.html
 │   └── README.md
