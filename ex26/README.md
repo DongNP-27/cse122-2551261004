@@ -14,3 +14,10 @@ Trang biểu mẫu đăng ký tham gia Câu lạc bộ Lập trình Web sử d�
 - **Bootstrap Form & Validation**: Các thành phần `.form-control`, `.form-label`, `.radio` và thuộc tính `data-bs-validate`, `required`.
 - **Bootstrap Grid & Flex**: Chia cột biểu mẫu với `.row`, `.md:col-6`, `.col-12` và sắp xếp nhóm radio bằng `.d-flex`, `.flex-wrap`.
 - **Bootstrap Card**: Đóng khung biểu mẫu trong `.card` (`.card-header`, `.card-body`, `.shadow-sm`).
+
+## Cài đặt
+
+Không cần cài đặt thư viện hay công cụ build. Để chạy trang và tự động tải lại khi chỉnh sửa:
+
+1. Mở thư mục bài tập bằng Visual Studio Code.
+2. Cài đặt extension **Live Server** (tác giả: *Ritwick Dey*) từ mục Extensions (`Ctrl + Shift + X`).
