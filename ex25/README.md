@@ -1,4 +1,4 @@
-# Bài tập Bootstrap - Bài 25: CSE.TLU Travel
+﻿# Bài tập Bootstrap - Bài 25: CSE.TLU Travel
 
 ## Mô tả
 
@@ -41,6 +41,12 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 
 - `index.html`: Cấu trúc trang giới thiệu du lịch CSE.TLU Travel.
 - `css/style.css`: Tùy chỉnh giao diện bổ sung cho Bootstrap.
+
+## Nguồn ảnh
+
+- `vinhhalong`: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYnvA3eSYdEnDgGXoeykNg8FM56gjIzlbZxoj-j9RfyKFWYXVvplhXrgrN&s=10
+- `thac`: https://booking.pystravel.vn/uploads/posts/avatar/1691666247.jpg
+- `fansipan`: https://media-cdn-v2.laodong.vn/storage/newsportal/2020/1/9/777607/Dinh-Fansipan---Anh-.jpg
 
 ## Tác giả và liên hệ
 
