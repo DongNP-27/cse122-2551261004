@@ -51,3 +51,4 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 ## Tác giả và liên hệ
 
 Repository: [DongNP-27/cse122-2551261004](https://github.com/DongNP-27/cse122-2551261004)
+Email: [dongnp.a1tl.2007@gmail.com](mailto:dongnp.a1tl.2007@gmail.com)
